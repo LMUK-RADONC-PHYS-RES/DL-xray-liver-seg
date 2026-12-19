@@ -1,0 +1,16 @@
+__pycache__/
+*.pyc
+.pytest_cache/
+results/training/**/*.pth
+results/training/**/*.pt
+results/training/nnUNet_raw/
+results/training/nnUNet_preprocessed/
+results/training/nnUNet_retrained/
+results/training/nnUNet/**/fold_*/
+results/training/nnUNet/**/*.png
+results/training/nnUNet/**/*.txt
+results/training/nnUNet/**/*.log
+results/inference/*/
+results/analysis/*.csv
+!results/training/nnUNet/Dataset602_DRR-4DCT-3-channel-combined-768-largeDataset/nnUNetTrainer__nnUNetResEncUNetLPlans__2d/plans.json
+!results/training/nnUNet/Dataset602_DRR-4DCT-3-channel-combined-768-largeDataset/nnUNetTrainer__nnUNetResEncUNetLPlans__2d/dataset.json

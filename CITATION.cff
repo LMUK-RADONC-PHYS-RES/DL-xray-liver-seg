@@ -1,0 +1,58 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite the article below."
+title: "DL-xray-liver-seg: deep-learning liver localization on non-coplanar stereoscopic X-rays"
+version: 1.0.0
+license: Apache-2.0
+repository-code: "https://github.com/LMUK-RADONC-PHYS-RES/DL-xray-liver-seg"
+doi: 10.5281/zenodo.22676614
+authors:
+  - family-names: Radonic
+    given-names: Domagoj
+    orcid: "https://orcid.org/0000-0002-0180-7995"
+  - family-names: Blöcker
+    given-names: Tom Julius
+  - family-names: Huang
+    given-names: Lili
+  - family-names: Berlinger
+    given-names: Kajetan
+preferred-citation:
+  type: article
+  title: "Real-time liver localization on non-coplanar stereoscopic X-rays using deep learning"
+  journal: "Physics and Imaging in Radiation Oncology"
+  year: 2026
+  month: 12
+  start: "101151"
+  doi: 10.1016/j.phro.2026.101151
+  authors:
+    - family-names: Radonic
+      given-names: Domagoj
+      orcid: "https://orcid.org/0000-0002-0180-7995"
+    - family-names: Blöcker
+      given-names: Tom Julius
+    - family-names: Huang
+      given-names: Lili
+    - family-names: Berlinger
+      given-names: Kajetan
+    - family-names: Freislederer
+      given-names: Philipp
+    - family-names: da Silva Mendes
+      given-names: Vanessa Filipa
+      orcid: "https://orcid.org/0000-0002-6706-8590"
+    - family-names: Pieper
+      given-names: Lucas
+    - family-names: Bert
+      given-names: Christoph
+      orcid: "https://orcid.org/0000-0002-8539-6600"
+    - family-names: Corradini
+      given-names: Stefanie
+      orcid: "https://orcid.org/0000-0001-8709-7252"
+    - family-names: Belka
+      given-names: Claus
+    - family-names: Riboldi
+      given-names: Marco
+      orcid: "https://orcid.org/0000-0002-2431-4966"
+    - family-names: Landry
+      given-names: Guillaume
+    - family-names: Kurz
+      given-names: Christopher
+      orcid: "https://orcid.org/0009-0005-5565-4591"

@@ -1,0 +1,13 @@
+{
+    "channel_names": {
+        "0": "pDRR_2",
+        "1": "pDRR_label_2",
+        "2": "tDRR_2"
+    },
+    "labels": {
+        "background": 0,
+        "LIVER": 1
+    },
+    "numTraining": 7862,
+    "file_ending": ".mha"
+}
