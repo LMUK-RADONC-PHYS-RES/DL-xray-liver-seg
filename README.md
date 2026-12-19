@@ -101,6 +101,11 @@ Phys Imaging Radiat Oncol 2026;101151. https://doi.org/10.1016/j.phro.2026.10115
 
 `CITATION.cff` holds the same reference.
 
+## AI assistance
+Preparing this release (restructuring the research code, writing the tests and the
+documentation) was assisted by Claude (Anthropic). All code was reviewed by the authors and
+verified against the outputs of the original research code.
+
 ## License
 The code is released under the Apache-2.0 license (see `LICENSE`). The article is published under CC BY-NC-ND 4.0.
 
